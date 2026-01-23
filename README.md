@@ -134,7 +134,7 @@ The system is modular, reproducible, and can be extended with:
 
 ## 👤 Author
 
-**Vasuki Nagesh**  
+**Vasuki Nagesh Naik**  
 IT Student – CMR University  
 Bangalore, India  
 
